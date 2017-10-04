@@ -1,10 +1,10 @@
-# Vektorinis Lietuvos OpenStreetMap žemėlapis
+= Vektorinis Lietuvos OpenStreetMap žemėlapis =
 Šio projekto tikslas yra teikti vektorines Lietuvos žemėlapio kaladėles.
 
-## Sluoksniai
+== Sluoksniai ==
 Teikiami žemiau išvardinti sluoksniai su nurodytais atributais.
 
-### roads
+=== roads ===
 Aprašymas: automobilių, traukinių, dviračių ir pėsčiųjų keliai.
 Mastelis: 7-15
 Laukai:
@@ -41,49 +41,49 @@ Laukai:
 ** no
 * name (11-15)
 
-### water
+=== water ===
 **Aprašymas:** TODO
 
 **Mastelis:** 9-16
 
 **Atributai:** TODO
 
-### landuse
+=== landuse ===
 **Aprašymas:** TODO
 
 **Mastelis:** 8-16
 
 **Atributai:** TODO
 
-### buildings
+=== buildings ===
 **Aprašymas:** TODO
 
 **Mastelis:** 8-16
 
 **Atributai:** TODO
 
-### poi
+=== poi ===
 **Aprašymas:** TODO
 
 **Mastelis:** 16
 
 **Atributai:** TODO
 
-### boundaries
+=== boundaries ===
 **Aprašymas:** TODO
 
 **Mastelis:** 7-10
 
 **Atributai:** TODO
 
-### places
+=== places ===
 **Aprašymas:** TODO
 
 **Mastelis:** 7-14
 
 **Atributai:** TODO
 
-### coastline
+=== coastline ===
 **Aprašymas:** TODO
 
 **Mastelis:** Visi
