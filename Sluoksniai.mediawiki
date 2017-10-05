@@ -1,10 +1,10 @@
 Vektorinėse kaladėlėse teikiami skirtingi sluoksniai (skirtingos objektų grupės).
 Šiuo metu teikiami tokie sluoksniai:
-* roads
-* water
-* landuse
-* buildings
-* poi
-* boundaries
-* places
-* coastline
+* [[Sluoksnis roads|roads]]
+* [[Sluoksnis water|water]]
+* [[Sluoksnis landuse|landuse]]
+* [[Sluoksnis buildings|buildings]]
+* [[Sluoksnis poi|poi]]
+* [[Sluoksnis boundaries|boundaries]]
+* [[Sluoksnis places|places]]
+* [[Sluoksnis coastline|coastline]]
