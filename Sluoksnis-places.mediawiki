@@ -1,0 +1,7 @@
+=== places ===
+**Aprašymas:** TODO
+
+**Mastelis:** 7-14
+
+**Atributai:** TODO
+
