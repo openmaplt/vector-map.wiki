@@ -2,3 +2,13 @@
 Vektorinės kaladėlės kuriamos serveryje ir perduodamos klientui, kur naudojant json faile aprašytą stilių yra braižomas žemėlapis. Taigi naudojant tas pačias kaladėles galima sukurti neribotą skaičių skirtingų (išvaizdų) žemėlapių.
 
 Kaladėlėse informacija skirstoma į sluoksnius. Kiekviename sluoksnyje yra atskira grupė objektų, su savais atributais. Informaciją apie sluoksnius rasite puslapyje [[Sluoksniai]].
+
+= Žemėlapių stiliai =
+Stiliai naudoja teikiamas vektorines kaladėles. Stiliuose nurodoma, kurią informaciją iš kaladėlių naudoti ir kaip ją vaizduoti (kokiomis spalvomis, pločiais, šablonais, piktogramomis ir pan.)
+Stilius - tai json failas. Jį galima kurti rankomis paskaičius [https://www.mapbox.com/mapbox-gl-js/style-spec/ MapboxGL stilių specifikaciją]
+
+Arba galima naudoti vizualią priemonę - [https://maputnik.github.io Maputnik]
+
+Kad nereikėtų pradėti nuo nulio, galite atsidaryti šiuo metu openmap.lt naudojamus stilius ir juos koreguoti:
+* [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/map.json#7/55.174/23.195 standartinis stilius]
+* [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/hybrid.json#7/55.174/23.195 hibridinis stilius su ortofotografija]
