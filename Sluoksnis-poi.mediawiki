@@ -1,0 +1,7 @@
+=== poi ===
+**Aprašymas:** TODO
+
+**Mastelis:** 16
+
+**Atributai:** TODO
+
