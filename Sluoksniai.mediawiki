@@ -1,0 +1,10 @@
+Vektorinėse kaladėlėse teikiami skirtingi sluoksniai (skirtingos objektų grupės).
+Šiuo metu teikiami tokie sluoksniai:
+* roads
+* water
+* landuse
+* buildings
+* poi
+* boundaries
+* places
+* coastline
