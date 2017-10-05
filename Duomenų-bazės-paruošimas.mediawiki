@@ -1,0 +1,8 @@
+Naudojama ''osm2pgsql'' sukurta duomenų bazė.
+Duomenis galima atsisiųsti iš:
+* http://osm.ramuno.lt/ - Lietuvos duomenys, atnaujinami kasdien
+* http://download.geofabrik.de/ - Viso pasaulio, žemynų, šalių, regionų duomenys (įskaitant ir Lietuvos), atnaujinama kasdien
+
+Duomenys diegiami į PostgreSQL duomenų bazę su PostGIS plėtiniu. Diegimo komanda:
+
+<pre>osm2pgsql -d gis duomenų_failas.pbf</pre>
