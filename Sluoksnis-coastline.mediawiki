@@ -1,0 +1,6 @@
+=== coastline ===
+**Aprašymas:** TODO
+
+**Mastelis:** Visi
+
+**Atributai:** TODO
