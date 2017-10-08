@@ -1,5 +1,6 @@
-Vektorinėse kaladėlėse teikiami skirtingi sluoksniai (skirtingos objektų grupės).
-Šiuo metu teikiami tokie sluoksniai:
+Informacija vektorinėse kaladėlėse skirstoma į atskirus sluoksnius.
+Kiekviename sluoksnyje yra skirtingų tipų objektai ir pateikiama skirtinga informacija (atributai) apie objektus.
+Teikiami tokie sluoksniai:
 * [[Sluoksnis roads|roads]]
 * [[Sluoksnis water|water]]
 * [[Sluoksnis landuse|landuse]]
