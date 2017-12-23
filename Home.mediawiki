@@ -12,3 +12,5 @@ Arba galima naudoti vizualią priemonę - [https://maputnik.github.io Maputnik]
 Kad nereikėtų pradėti nuo nulio, galite atsidaryti šiuo metu openmap.lt naudojamus stilius ir juos koreguoti:
 * [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/map.json#7/55.174/23.195 standartinis stilius]
 * [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/hybrid.json#7/55.174/23.195 hibridinis stilius su ortofotografija]
+* [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/bicycle.json#7/55.174/23.195 dviračių stilius]
+* [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/bicycle_hybrid.json#7/55.174/23.195 dviračių hibridinis stilius su ortofotografija]
