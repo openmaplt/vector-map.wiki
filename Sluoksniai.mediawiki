@@ -2,6 +2,7 @@ Informacija vektorinėse kaladėlėse skirstoma į atskirus sluoksnius.
 Kiekviename sluoksnyje yra skirtingų tipų objektai ir pateikiama skirtinga informacija (atributai) apie objektus.
 
 Teikiami tokie sluoksniai:
+* [[Sluoksnis address|address]]
 * [[Sluoksnis roads|roads]]
 * [[Sluoksnis water|water]]
 * [[Sluoksnis landuse|landuse]]
@@ -9,4 +10,9 @@ Teikiami tokie sluoksniai:
 * [[Sluoksnis poi|poi]]
 * [[Sluoksnis boundaries|boundaries]]
 * [[Sluoksnis places|places]]
+* [[Sluoksnis names|names]]
+* [[Sluoksnis protected|protected]]
 * [[Sluoksnis coastline|coastline]]
+* [[Sluoksnis routes|routes]]
+* [[Sluoksnis bicycle|bicycle]]
+* [[Sluoksnis craftbeer|craftbeer]]
