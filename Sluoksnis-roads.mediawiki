@@ -3,62 +3,61 @@
 <br>'''Mastelis:''' 7-15
 <br>'''Laukai:'''
 {|
-!laukas/reikšmė!!aprašymas!!min mastelis!!maks mastelis
+!laukas!!reikšmė!!aprašymas!!min-maks mastelis
 |-
-|kind||kelio tipas (masteliai, kuriuose grąžinami tokio tipo keliai||&nbsp;||&nbsp;
+|kind||&nbsp;||kelio tipas (masteliai, kuriuose grąžinami tokio tipo keliai||&nbsp;
 |-
-|motorway||&nbsp;||7||15
+|&nbsp;||motorway||&nbsp;||7-15
 |-
-|motorway_link||&nbsp;||7||15
+|&nbsp;||motorway_link||&nbsp;||7-15
 |-
-|trunk||&nbsp;||7||15
+|&nbsp;||trunk||&nbsp;||7-15
 |-
-|trunk_link||&nbsp;||9||15
+|&nbsp;||trunk_link||&nbsp;||9-15
 |-
-|primary||&nbsp;||7||15
+|&nbsp;||primary||&nbsp;||7-15
 |-
-|primary_link||&nbsp;||9||15
+|&nbsp;||primary_link||&nbsp;||9-15
 |-
-|secondary||&nbsp;||9||15
+|&nbsp;||secondary||&nbsp;||9-15
 |-
-|secondary_link||&nbsp;||9||15
+|&nbsp;||secondary_link||&nbsp;||9-15
 |-
-|tertiary||&nbsp;||9||15
+|&nbsp;||tertiary||&nbsp;||9-15
 |-
-|tertiary_link||&nbsp;||9||15
+|&nbsp;||tertiary_link||&nbsp;||9-15
 |-
-|unclassified||&nbsp;||9||15
+|&nbsp;||unclassified||&nbsp;||9-15
 |-
-|residential||&nbsp;||9||15
+|&nbsp;||residential||&nbsp;||9-15
 |-
-|living_street||&nbsp;||9||15
+|&nbsp;||living_street||&nbsp;||9-15
 |-
-|rail||&nbsp;||9||15
+|&nbsp;||rail||&nbsp;||9-15
 |-
-|pedestrian||&nbsp;||9||15
+|&nbsp;||pedestrian||&nbsp;||9-15
 |-
-|track||&nbsp;||13||15
+|&nbsp;||track||&nbsp;||13-15
 |-
-|runway||&nbsp;||13||15
+|&nbsp;||runway||&nbsp;||13-15
 |-
-|taxiway||&nbsp;||13||15
+|&nbsp;||taxiway||&nbsp;||13-15
 |-
-|parking_position||&nbsp;||13||15
+|&nbsp;||parking_position||&nbsp;||13-15
 |-
-|proposed||&nbsp;||15||15
+|&nbsp;||proposed||&nbsp;||15-15
 |-
-|construction||&nbsp;||15||15
+|&nbsp;||construction||&nbsp;||15-15
 |-
-|service||&nbsp;||15||15
+|&nbsp;||service||&nbsp;||15-15
 |-
-|footway||&nbsp;||15||15
+|&nbsp;||footway||&nbsp;||15-15
 |-
-|path||&nbsp;||15||15
+|&nbsp;||path||&nbsp;||15-15
+|-
+|is_tunnel||yes,no||ar tai tunelis||&nbsp;
+|-
+|is_bridge||yes,no||ar tai tiltas||&nbsp;
+|-
+|name||''tekstas''||Kelio pavadinimas||11-15
 |}
-* is_tunnel - ar tai tunelis
-** yes
-** no
-* is_bridge - ar tai tiltas
-** yes
-** no
-* name (11-15)
