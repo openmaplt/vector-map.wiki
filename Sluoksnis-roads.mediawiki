@@ -1,6 +1,7 @@
 == roads ==
 '''Aprašymas:''' automobilių, traukinių, dviračių ir pėsčiųjų keliai.
 <br>'''Mastelis:''' 7-15
+<br>'''Tipas:''' Linija
 <br>'''Laukai:'''
 {|
 !laukas!!reikšmė!!aprašymas!!min-maks mastelis
