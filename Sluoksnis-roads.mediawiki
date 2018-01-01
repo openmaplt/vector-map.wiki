@@ -7,57 +7,61 @@
 |-
 |kind||&nbsp;||kelio tipas (masteliai, kuriuose grąžinami tokio tipo keliai||&nbsp;
 |-
-|&nbsp;||motorway||&nbsp;||7-15
+|&nbsp;||motorway||highway=motorway||7-15
 |-
-|&nbsp;||motorway_link||&nbsp;||7-15
+|&nbsp;||motorway_link||highway=motorway_link||7-15
 |-
-|&nbsp;||trunk||&nbsp;||7-15
+|&nbsp;||trunk||highway=trunk||7-15
 |-
-|&nbsp;||trunk_link||&nbsp;||9-15
+|&nbsp;||trunk_link||highway=trunk_link||9-15
 |-
-|&nbsp;||primary||&nbsp;||7-15
+|&nbsp;||primary||highway=primary||7-15
 |-
-|&nbsp;||primary_link||&nbsp;||9-15
+|&nbsp;||primary_link||highway=primary_link||9-15
 |-
-|&nbsp;||secondary||&nbsp;||9-15
+|&nbsp;||secondary||highway=secondary||9-15
 |-
-|&nbsp;||secondary_link||&nbsp;||9-15
+|&nbsp;||secondary_link||highway=secondary_link||9-15
 |-
-|&nbsp;||tertiary||&nbsp;||9-15
+|&nbsp;||tertiary||highway=tertiary||9-15
 |-
-|&nbsp;||tertiary_link||&nbsp;||9-15
+|&nbsp;||tertiary_link||highway=tertiary_link||9-15
 |-
-|&nbsp;||unclassified||&nbsp;||9-15
+|&nbsp;||unclassified||highway=unclassified||9-15
 |-
-|&nbsp;||residential||&nbsp;||9-15
+|&nbsp;||residential||highway=residential||9-15
 |-
-|&nbsp;||living_street||&nbsp;||9-15
+|&nbsp;||living_street||highway=living_street||9-15
 |-
-|&nbsp;||rail||&nbsp;||9-15
+|&nbsp;||rail||railway=rail and service is null||9-14
 |-
-|&nbsp;||pedestrian||&nbsp;||9-15
+|&nbsp;||&nbsp;||railway=rail||15-15
 |-
-|&nbsp;||track||&nbsp;||13-15
+|&nbsp;||pedestrian||highway=pedestrian||9-15
 |-
-|&nbsp;||runway||&nbsp;||13-15
+|&nbsp;||track||highway=track||13-15
 |-
-|&nbsp;||taxiway||&nbsp;||13-15
+|&nbsp;||runway||aeroway=runway||13-15
 |-
-|&nbsp;||parking_position||&nbsp;||13-15
+|&nbsp;||taxiway||aeroway=taxiway||13-15
 |-
-|&nbsp;||proposed||&nbsp;||15-15
+|&nbsp;||parking_position||aeroway=parking_position||13-15
 |-
-|&nbsp;||construction||&nbsp;||15-15
+|&nbsp;||proposed||highway=proposed||15-15
 |-
-|&nbsp;||service||&nbsp;||15-15
+|&nbsp;||construction||highway=construction||15-15
 |-
-|&nbsp;||footway||&nbsp;||15-15
+|&nbsp;||service||highway=service||15-15
 |-
-|&nbsp;||path||&nbsp;||15-15
+|&nbsp;||footway||highway=footway||15-15
 |-
-|is_tunnel||yes,no||ar tai tunelis||&nbsp;
+|&nbsp;||path||highway=path||15-15
 |-
-|is_bridge||yes,no||ar tai tiltas||&nbsp;
+|is_tunnel||yes,no||ar tai tunelis<br>tunnel is not null||15-15
 |-
-|name||''tekstas''||Kelio pavadinimas||11-15
+|is_bridge||yes,no||ar tai tiltas<br>bridge is not null||15-15
+|-
+|name||''tekstas''||Kelio pavadinimas<br>name=||11-15
+|-
+|ref||''tekstas''||Kelio numeris<br>ref=||9-15
 |}
