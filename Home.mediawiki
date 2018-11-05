@@ -14,3 +14,5 @@ Kad nereikėtų pradėti nuo nulio, galite atsidaryti šiuo metu openmap.lt naud
 * [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/hybrid.json#7/55.174/23.195 hibridinis stilius su ortofotografija]
 * [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/bicycle.json#7/55.174/23.195 dviračių stilius]
 * [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/bicycle_hybrid.json#7/55.174/23.195 dviračių hibridinis stilius su ortofotografija]
+* [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/topo.json#7/55.174/23.195 topografinis]
+* [https://maputnik.github.io/editor/?style=https://openmap.lt/styles/baseinai.json#7/55.174/23.195 upių baseinai]
