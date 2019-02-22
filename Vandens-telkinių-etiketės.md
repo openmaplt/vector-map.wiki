@@ -18,6 +18,8 @@ Jei centro linija netelpa, tada bandoma dėti vieną centro etiketę. Taigi tikr
 
 Pradžioje bandoma skaičiuoti centro liniją, ant kurios būtų galima nupaišyti 30 dydžio etiketę. Tai reiškia, kad skaičiuojant centro liniją, bus naudojami 30 taškų (paversti į atitinkamo mastelio metrus) dydžio kvadratai. Vandens telkinio geometrija šiek tiek supaprastinama ir padidinama pradžioje darant _st_buffer(size/1.3)_, o tada _st_buffer(size/2)_ (kur _size_ yra šrifto dydis paverstas metrais skaičiuojamame mastelyje, čia klausimas, ar skaičiuojant buferį reikia atsižvelgti į etiketės dydį, ar galimybė „išlįst“ turi būti fiksuota konkrečiam masteliui). Taip pašalinamos vidinės salos ir šiek tiek praplečiamas vandens telkinys, taip dalinai kompensuojant faktą, kad kvadratas gali tik truputį netilpti į vandens telkinį (nors per jį einanti etiketė pilnai tilps).
 
+Paskaičiuotą centro liniją bandoma supaprastinti (ištiesinti). Tiesinama 9 iteracijas, vis patikrinant, ar gauta centro linija su šrifto dydžio buferiu telpa į vandens telkinio geometriją.
+
 Jei centro liniją paskaičiuoti pavyko, tada tikrinama, ar jos ilgis didesnis bent už pusę vandens telkinį apibrėžiančio stačiakampio įstrižainės ilgio. Per trumpos centro linijos išmetamos kaip netinkamos. T.y. bus bandoma skaičiuoti centro liniją mažesniam etiketės dydžiui.
 
 Jei centro linija buvo pakankamo ilgio, tada skaičiuojamas tarpas tarp raidžių etiketėje. Tam naudojamas textSize14 dydis - kuris yra teksto dydis taškais (pikseliais) užrašytas 14 šriftu (šioje vietoje kol kas nelabai suprantu, kodėl teisingesni rezultatai gaunasi dalinant iš 28, o ne iš 14.
