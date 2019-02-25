@@ -25,3 +25,9 @@ Jei centro liniją paskaičiuoti pavyko, tada tikrinama, ar jos ilgis didesnis b
 Jei centro linija buvo pakankamo ilgio, tada skaičiuojamas tarpas tarp raidžių etiketėje. Tam naudojamas textSize14 dydis - kuris yra teksto dydis taškais (pikseliais) užrašytas 14 šriftu (šioje vietoje kol kas nelabai suprantu, kodėl teisingesni rezultatai gaunasi dalinant iš 28, o ne iš 14.
 
 Galų gale grubiai pažiūrima, kiek kaladėlių (kaladėlės dydis yra 512 taškų) užima paskaičiuota centro linija. Jei daugiau už 4, tai centro etiketės linija dalinama į gabalus po 1024 taškų. Mintis tokia, kad tokioje centro linijoje reikia braižyti daug etikečių, stengiantis, kad vienu metu matytųsi viena iš jų (tiksliai to paskaičiuoti neįmanoma, nes centro linijos geometrija yra viena, o rodoma ji labai skirtingų dydžių žemėlapiuose: nuo mobilių iki plačiaekranių).
+
+## Centro linijos skaičiavimas 2 ##
+
+TODO
+
+![paveikslas](https://user-images.githubusercontent.com/969513/53365248-716ee680-3949-11e9-8065-31828871b26e.png)
